@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session to Blog"
+  short_description: "Turn session logs into blog ideas and drafts"
+  default_prompt: "Use $session-to-blog to turn this Codex session log into blog candidates and a Korean draft."
